@@ -1,0 +1,3 @@
+overrides:
+  hermes-compiler: 250829098.0.4
+  react-native-svg: 15.15.3
